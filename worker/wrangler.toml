@@ -1,0 +1,11 @@
+name = "popcorn-series-proxy"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Set your bot token in Cloudflare Dashboard > Workers > Settings > Variables
+# BOT_TOKEN = "123456:ABC-DEF..."
+
+[[routes]]
+pattern = "proxy.yourdomain.com/*"
+zone_id = ""
